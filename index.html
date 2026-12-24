@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>You in Samiya's Eyes</title>
+<meta name="claude:search" content="A small friendship page where a visitor types their name and reads a personal note about how Samiya sees them. Warm, letter-like design with a name box and a reveal card.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,400&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>You in Samiya's Eyes</h1>
+  <p class="sub">Type your name. Be ready.</p>
+  <form id="f">
+    <input id="name" aria-label="Your name" placeholder="Your name" autocomplete="off" required>
+    <button>Show me</button>
+  </form>
+  <section id="note" hidden aria-live="polite">
+    <h2 id="hi"></h2>
+    <p id="msg"></p>
+    <div id="sign">— Samiya</div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
