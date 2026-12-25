@@ -18,9 +18,9 @@ const notes = {
   "khusboo": "First of all.. you are amazing from every aspect.. beautiful, kind, friendly and hardworking.. thank you for existing..\nAnd I like your hair so much.. keep shining, cutie.",
   "khushboo": "First of all.. you are amazing from every aspect.. beautiful, kind, friendly and hardworking.. thank you for existing..\nAnd I like your hair so much.. keep shining, cutie.",
   "jayed": "You always listened to all my bakwas throughout the year..\nThank you for that..",
-  "Minara": "you are the reasom of my life, I exist beacous of you..you re the person i love the most.",
-  "Sohana": "my cutie pie rasmalai..if my life was a daal you are the tadka on that.. seriously my life is incomplete witout without you..\nmummy papa ki taraf ye mere liye best gift tha..",
-  "Amina": "my rasmalai..main chahti hoon ki allah tumhe duniya ki saari khusiya de..i love you so much"
+  "minara": "you are the reasom of my life, I exist beacous of you..you re the person i love the most.",
+  "sohana": "my cutie pie rasmalai..if my life was a daal you are the tadka on that.. seriously my life is incomplete witout without you..\nmummy papa ki taraf ye mere liye best gift tha..",
+  "amina": "my rasmalai..main chahti hoon ki allah tumhe duniya ki saari khusiya de..i love you so much",
 };
 const fallback = "I haven't written yours yet. Or maybe you typed your name differently? Try your first name, or come and ask me.";
 document.getElementById('f').addEventListener('submit', e => {
