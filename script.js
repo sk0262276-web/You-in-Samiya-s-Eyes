@@ -1,5 +1,6 @@
 // One line per friend. Keys are lowercase names.
 const notes = {
+  "madhushree": "You are the most hardworking, determined, intelligent and supportive friend.. actually, you are so amazing that it feels like you're out of my range..\nKeep shining, cutie.",
   "anindya": "You are a soft and sweet, respectful, energetic, hardworking, intelligent and supportive friend.\nI never want to lose you..",
   "prithvijit": "You are that one friend whom I can tell anything. You are funny, intelligent and the chillest person I have ever met..",
   "shreyashri": "You are the sweetest friend I ever met. And you were friendly and supportive to me for no reason..\nThank you for existing..",
